@@ -1,71 +1,195 @@
-# Radisson Hotels India: Revenue Performance Capstone
+# Radisson Hotels India | Revenue Performance & Business Analytics Capstone
 
-**Muskan Sanwaria, Business Analyst**
-[LinkedIn](https://www.linkedin.com/in/muskan-sanwaria-a4ab5a413)
+**A Business Analytics Capstone Project by Muskan Sanwaria**
 
-An academic project on simulated data. It is not an official Radisson document.
+[![Excel](https://img.shields.io/badge/Excel-Data%20Analysis-green)](https://www.microsoft.com/excel)
+[![MySQL](https://img.shields.io/badge/MySQL-SQL%20Analysis-blue)](https://www.mysql.com/)
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)](https://powerbi.microsoft.com/)
 
-## Business questions
+---
 
-| # | Problem | Question | Tool |
-|---|---|---|---|
-| 1 | Occupancy | Where are rooms going unsold, and which gaps should be closed first? | Excel |
-| 2 | Cancellations | What drives cancellations, and how can realised revenue be protected? | MySQL |
-| 3 | Pricing | Where are room rate and occupancy moving against each other? | Power BI |
+## 1. Project Overview
 
-## Data
+This project focuses on analysing hotel revenue performance, occupancy patterns, booking cancellations and revenue leakage across 24 Radisson hotel properties in India.
 
-24 hotels (Business, Leisure and Airport), April 2024 to March 2026, in four files: `bookings`, `occupancy`, `hotels` and `rooms`. The raw CSVs are not included in this repository.
+The objective is to identify operational inefficiencies, understand revenue performance drivers and develop data-driven business recommendations to improve hotel profitability and capacity utilisation.
 
-Cleaning removed duplicate and invalid bookings (935,728 to 935,148 rows), corrected realised revenue errors, standardised platform and city names, blanked invalid ratings and filled missing room capacity. Details are in the Data Quality Log.
+The project simulates the role of a Business Analyst working with Revenue Management and Operations teams.
 
-## Key findings
+**Note:** This is an independent academic capstone project based on simulated data. It is not an official Radisson Hotel Group project or document.
 
-- **Occupancy** is 69.2% against a 75% target, a gap of 100,365 room-nights over two years. Business hotels fall from 75.7% on weekdays to 62.5% on weekends.
-- **Cancellations:** 21.9% of bookings cancel, and 55% of cancellations come within 2 days of check-in.
-- **October 2025 policy:** Direct Online cancellations rose from 18.4% to 31.3% and realisation fell from 80.9% to 71.2%, while OTAs did not move the same way.
-- **Pricing:** in FY 2026, ADR rose 5.9% but occupancy fell 1.8 points, so RevPAR grew only 3.6%.
+## 2. Business Problem
 
-## Recommendations
+Despite operating across multiple hotel categories, the business faces challenges related to:
 
-1. Offer Flex and Saver rates in place of free cancellation up to 1 day before arrival.
-2. Trim the steep rate rises at five hotels, testing first at Udaipur and Jaipur.
-3. Introduce weekend packages at Business hotels.
-4. Run a monsoon programme at Leisure hotels.
-5. Call high-risk bookings and pilot controlled overbooking.
+- Underutilised room capacity.
+- Booking cancellations and potential revenue leakage.
+- Differences in occupancy and pricing performance.
+- Opportunities to improve revenue realisation.
 
-Value estimates are scenarios, not forecasts, and overlap with one another.
+The analysis addresses three major business questions:
 
-## Folder structure
+| Business Area | Key Business Question | Tool |
+|---|---|---|
+| Occupancy & Capacity | Where are rooms going unsold, and which gaps should be closed first? | Excel |
+| Cancellations & Revenue Leakage | What drives cancellations, and how can realised revenue be protected? | MySQL |
+| Pricing & Revenue Performance | Where are room rates and occupancy moving against each other? | Power BI |
 
+## 3. Project Scope & Dataset
+
+- **Properties:** 24 hotels across India.
+- **Hotel Categories:** Business, Leisure and Airport.
+- **Analysis Period:** April 2024 – March 2026.
+- **Data Tables:** Bookings, Occupancy, Hotels and Rooms.
+- **Data Source:** Simulated hotel operations dataset.
+
+The raw CSV datasets are not included in this repository.
+
+### Data Preparation
+
+Data cleaning and preparation included:
+
+- Removing duplicate and invalid bookings.
+- Correcting realised revenue errors.
+- Standardising platform and city names.
+- Handling invalid ratings.
+- Filling missing room capacity values.
+
+Booking records were reduced from 935,728 to 935,148 after cleaning. Further details are documented in the Data Quality Log.
+
+## 4. Tools & Technical Skills
+
+| Tool | Application |
+|---|---|
+| Microsoft Excel | Data cleaning, Power Query, Power Pivot, PivotTables and occupancy analysis |
+| MySQL | Data querying, aggregations, CTEs, window functions and cancellation analysis |
+| Power BI | Data modelling, DAX measures, KPI analysis and interactive dashboards |
+
+## 5. Analysis & Key Findings
+
+### A. Occupancy & Capacity Analysis – Excel
+
+**Objective:** Identify underutilised room capacity and understand occupancy performance across properties.
+
+Key findings:
+
+- Overall occupancy was 69.2%, against a 75% target.
+- The occupancy gap represented approximately 100,365 room-nights over two years.
+- Business hotels recorded 75.7% weekday occupancy compared with 62.5% on weekends.
+
+### B. Cancellations & Revenue Leakage – MySQL
+
+**Objective:** Understand cancellation patterns, booking behaviour and revenue realisation.
+
+Key findings:
+
+- 21.9% of bookings were cancelled.
+- 55% of cancellations occurred within two days of check-in.
+- Following the October 2025 policy change, Direct Online cancellation rates increased from 18.4% to 31.3%.
+- Direct Online revenue realisation declined from 80.9% to 71.2%, while OTAs did not show the same movement.
+
+### C. Pricing & Revenue Performance – Power BI
+
+**Objective:** Evaluate the relationship between room pricing, occupancy and revenue performance.
+
+Key findings:
+
+- In FY 2026, ADR increased by 5.9%.
+- Occupancy declined by 1.8 percentage points.
+- RevPAR grew by only 3.6%.
+
+This highlights the importance of evaluating pricing decisions alongside occupancy rather than relying on room rates alone.
+
+## 6. Business Recommendations
+
+Based on the analysis, the following recommendations were developed:
+
+1. **Cancellation Management:** Introduce Flex and Saver rate plans instead of offering free cancellation up to one day before arrival.
+2. **Pricing Optimisation:** Review steep rate increases at five hotels, initially testing at Udaipur and Jaipur.
+3. **Weekend Occupancy:** Introduce targeted weekend packages for Business hotels.
+4. **Seasonal Demand:** Develop monsoon-focused promotional programmes for Leisure hotels.
+5. **Revenue Protection:** Identify high-risk bookings for follow-up and pilot controlled overbooking.
+
+*Value estimates are scenarios rather than forecasts, and individual recommendations may overlap.*
+
+## 7. Repository Structure
+
+```text
+Muskan_Sanwaria_Radisson_Capstone/
+│
+├── 1_Framing_Notes/
+│   └── Project framing and recommendations
+│
+├── 2_Excel/
+│   └── Excel workbook, Power Query scripts
+│       and Data Quality Log
+│
+├── 3_SQL/
+│   └── MySQL queries and analysis outputs
+│
+├── 4_PowerBI/
+│   └── Power BI dashboard, DAX measures,
+│       theme and supporting files
+│
+├── 5_Executive_Deck/
+│   └── Executive presentation
+│
+└── README.md
 ```
-01_framing_notes/   three framing notes and the recommendations (PDF)
-02_excel/           workbook, Power Query scripts, data quality log
-03_sql/             Radisson.sql and output slides
-04_powerbi/         .pbix file, theme, DAX measures, annotated deck
-05_executive_deck/  executive summary deck
-README.md
-```
 
-## How to run
+## 8. How to Explore the Project
 
-- **Excel:** open the workbook in Excel for Windows with Power Pivot. In Power Query, change the source folder path to where your CSVs are, then select **Data > Refresh All**.
-- **SQL:** load the four tables into MySQL 8 and apply the cleaning rules above. Then run `Radisson.sql`; its first section checks that the data is clean.
-- **Power BI:** open the `.pbix`, update the data source path and refresh.
+**Excel Analysis**
+- Open the Excel workbook in Excel for Windows with Power Pivot.
+- Update the source folder path in Power Query.
+- Select Data → Refresh All.
 
-## Definitions
+**SQL Analysis**
+- Load the four required tables into MySQL 8.
+- Apply the documented cleaning rules.
+- Execute `Radisson.sql` to explore the analysis.
 
-- The financial year runs April to March.
-- Weekend nights are Friday and Saturday.
-- Occupancy = rooms sold / rooms available.
-- ADR = checked-out revenue / room-nights sold.
-- RevPAR = realised revenue / rooms available.
-- Realisation = realised revenue / generated revenue.
+**Power BI Dashboard**
+- Open the `.pbix` file using Power BI Desktop.
+- Update the data source path.
+- Refresh the dataset to explore the dashboard.
 
-## Limitations
+The raw CSV files are not included, so the analysis files may require an appropriately structured replacement dataset to refresh.
 
-- The data is simulated.
-- Commission costs, competitor rates and guests' reasons for cancelling are not available.
-- The links between rate rises, policy and cancellations are strong patterns, not proof of cause.
-- Risk-score weights were set and tested on the same data.
+## 9. KPI Definitions
+
+| KPI | Definition |
+|---|---|
+| Occupancy % | Rooms Sold / Rooms Available |
+| ADR | Checked-out Revenue / Room-nights Sold |
+| RevPAR | Realised Revenue / Rooms Available |
+| Revenue Realisation % | Realised Revenue / Generated Revenue |
+
+**Additional conventions:**
+- Financial year: April to March.
+- Weekend nights: Friday and Saturday.
+
+## 10. Project Limitations
+
+- The dataset is simulated and does not represent actual Radisson operational records.
+- Commission costs, competitor rates and guests' reasons for cancellation are unavailable.
+- Relationships between rate changes, policies and cancellations indicate patterns, not proven causation.
+- Risk-score weights were developed and tested on the same dataset.
 - Dashboard year-on-year values are meaningful only when a single financial year (2026) is selected.
+
+## 11. Key Learning Outcomes
+
+Through this capstone project, I applied business analysis and data analytics techniques to a simulated hospitality business scenario, including:
+
+- Translating business problems into analytical questions.
+- Analysing operational and revenue performance.
+- Writing SQL queries to identify cancellation patterns.
+- Building analytical dashboards and KPI measures.
+- Converting data findings into actionable business recommendations.
+
+---
+
+**Created by: Muskan Sanwaria**  
+Business Analyst | Economics Postgraduate | Data Analytics
+
+[GitHub Repository](https://github.com/muskansanwaria/Muskan_Sanwaria_Radisson_Capstone)
